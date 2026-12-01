@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://magicthp.github.io/ninetohero/sitemap.xml
+Sitemap: https://ninetohero.com/sitemap.xml
