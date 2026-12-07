@@ -53,7 +53,7 @@
 </header>
 <main>
 <section class="jeu">
-<div class="telephone"><video src="../img/partie.mp4" poster="../img/partie.jpg" autoplay muted loop playsinline width="360" height="780" aria-label="Una partita: l&#x27;eroe vola di notte, l&#x27;impiegato corre di giorno, un tocco li fa saltare insieme"></video></div>
+<div class="telephone"><video id="partie" src="../img/partie.mp4" poster="../img/partie.jpg" autoplay muted loop playsinline width="360" height="780" aria-label="Una partita: l&#x27;eroe vola di notte, l&#x27;impiegato corre di giorno, un tocco li fa saltare insieme"></video></div>
 <div>
 <p class="espace accent">Come si gioca</p>
 <h2>Un solo tocco. Saltano tutti e due.</h2>
@@ -65,7 +65,7 @@
 <section class="figurines">
 <p class="espace clair">Le statuine</p>
 <h2>Scegli chi corre e chi vola</h2>
-<div class="grille"><div class="carte"><img src="../img/heros-portrait.png" alt="L&#x27;eroe" loading="lazy"><p>L&#x27;eroe</p></div><div class="carte"><img src="../img/heroine-portrait.png" alt="L&#x27;eroina" loading="lazy"><p>L&#x27;eroina</p></div><div class="carte"><img src="../img/employe-portrait-0.png" alt="L&#x27;impiegato" loading="lazy"><p>L&#x27;impiegato</p></div><div class="carte"><img src="../img/employee-portrait-0.png" alt="L&#x27;impiegata" loading="lazy"><p>L&#x27;impiegata</p></div></div>
+<div class="grille"><div class="carte"><img src="../img/heros-portrait.png" alt="" loading="lazy"><p>L&#x27;eroe</p></div><div class="carte"><img src="../img/heroine-portrait.png" alt="" loading="lazy"><p>L&#x27;eroina</p></div><div class="carte"><img src="../img/employe-portrait-0.png" alt="" loading="lazy"><p>L&#x27;impiegato</p></div><div class="carte"><img src="../img/employee-portrait-0.png" alt="" loading="lazy"><p>L&#x27;impiegata</p></div></div>
 </section>
 </main>
 <footer>
@@ -76,5 +76,6 @@
 </footer>
 
 
+<script>if(matchMedia("(prefers-reduced-motion: reduce)").matches){var v=document.getElementById("partie");v.removeAttribute("autoplay");v.pause();v.controls=true;}</script>
 </body>
 </html>

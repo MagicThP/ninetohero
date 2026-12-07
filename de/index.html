@@ -53,7 +53,7 @@
 </header>
 <main>
 <section class="jeu">
-<div class="telephone"><video src="../img/partie.mp4" poster="../img/partie.jpg" autoplay muted loop playsinline width="360" height="780" aria-label="Eine Runde: Der Held fliegt nachts, der Angestellte rennt am Tag, ein Tipp lässt beide springen"></video></div>
+<div class="telephone"><video id="partie" src="../img/partie.mp4" poster="../img/partie.jpg" autoplay muted loop playsinline width="360" height="780" aria-label="Eine Runde: Der Held fliegt nachts, der Angestellte rennt am Tag, ein Tipp lässt beide springen"></video></div>
 <div>
 <p class="espace accent">So wird gespielt</p>
 <h2>Ein Tipp. Beide springen.</h2>
@@ -65,7 +65,7 @@
 <section class="figurines">
 <p class="espace clair">Die Figuren</p>
 <h2>Wähle, wer rennt und wer fliegt</h2>
-<div class="grille"><div class="carte"><img src="../img/heros-portrait.png" alt="Der Held" loading="lazy"><p>Der Held</p></div><div class="carte"><img src="../img/heroine-portrait.png" alt="Die Heldin" loading="lazy"><p>Die Heldin</p></div><div class="carte"><img src="../img/employe-portrait-0.png" alt="Der Angestellte" loading="lazy"><p>Der Angestellte</p></div><div class="carte"><img src="../img/employee-portrait-0.png" alt="Die Angestellte" loading="lazy"><p>Die Angestellte</p></div></div>
+<div class="grille"><div class="carte"><img src="../img/heros-portrait.png" alt="" loading="lazy"><p>Der Held</p></div><div class="carte"><img src="../img/heroine-portrait.png" alt="" loading="lazy"><p>Die Heldin</p></div><div class="carte"><img src="../img/employe-portrait-0.png" alt="" loading="lazy"><p>Der Angestellte</p></div><div class="carte"><img src="../img/employee-portrait-0.png" alt="" loading="lazy"><p>Die Angestellte</p></div></div>
 </section>
 </main>
 <footer>
@@ -76,5 +76,6 @@
 </footer>
 
 
+<script>if(matchMedia("(prefers-reduced-motion: reduce)").matches){var v=document.getElementById("partie");v.removeAttribute("autoplay");v.pause();v.controls=true;}</script>
 </body>
 </html>

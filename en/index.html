@@ -53,7 +53,7 @@
 </header>
 <main>
 <section class="jeu">
-<div class="telephone"><video src="../img/partie.mp4" poster="../img/partie.jpg" autoplay muted loop playsinline width="360" height="780" aria-label="A game: the hero flies by night, the worker runs by day, one tap makes them jump together"></video></div>
+<div class="telephone"><video id="partie" src="../img/partie.mp4" poster="../img/partie.jpg" autoplay muted loop playsinline width="360" height="780" aria-label="A game: the hero flies by night, the worker runs by day, one tap makes them jump together"></video></div>
 <div>
 <p class="espace accent">How to play</p>
 <h2>One tap. Both of them jump.</h2>
@@ -65,7 +65,7 @@
 <section class="figurines">
 <p class="espace clair">The figures</p>
 <h2>Choose who runs, and who flies</h2>
-<div class="grille"><div class="carte"><img src="../img/heros-portrait.png" alt="The hero" loading="lazy"><p>The hero</p></div><div class="carte"><img src="../img/heroine-portrait.png" alt="The heroine" loading="lazy"><p>The heroine</p></div><div class="carte"><img src="../img/employe-portrait-0.png" alt="The male worker" loading="lazy"><p>The male worker</p></div><div class="carte"><img src="../img/employee-portrait-0.png" alt="The female worker" loading="lazy"><p>The female worker</p></div></div>
+<div class="grille"><div class="carte"><img src="../img/heros-portrait.png" alt="" loading="lazy"><p>The hero</p></div><div class="carte"><img src="../img/heroine-portrait.png" alt="" loading="lazy"><p>The heroine</p></div><div class="carte"><img src="../img/employe-portrait-0.png" alt="" loading="lazy"><p>The male worker</p></div><div class="carte"><img src="../img/employee-portrait-0.png" alt="" loading="lazy"><p>The female worker</p></div></div>
 </section>
 </main>
 <footer>
@@ -76,5 +76,6 @@
 </footer>
 
 
+<script>if(matchMedia("(prefers-reduced-motion: reduce)").matches){var v=document.getElementById("partie");v.removeAttribute("autoplay");v.pause();v.controls=true;}</script>
 </body>
 </html>

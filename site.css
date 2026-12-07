@@ -9,7 +9,7 @@ body{margin:0;font-family:"Space Grotesk",-apple-system,BlinkMacSystemFont,sans-
 a{color:var(--accent)}
 img{max-width:100%;display:block}
 h2{font-size:1.7rem;margin:.2rem 0 1rem;line-height:1.15}
-.espace{letter-spacing:.32em;text-transform:uppercase;font-weight:700;font-size:.8rem;margin:0}
+.espace{letter-spacing:.18em;text-transform:uppercase;font-weight:700;font-size:.9rem;margin:0}
 .espace a{color:inherit;text-decoration:none}
 .clair{color:var(--lavande)}.sombre{color:var(--encre2)}.accent{color:var(--accent)}
 .titre{font-weight:700;font-size:clamp(2.6rem,9vw,3.5rem);line-height:.98;letter-spacing:.01em;margin:.3rem 0}
@@ -21,7 +21,7 @@ h2{font-size:1.7rem;margin:.2rem 0 1rem;line-height:1.15}
 .badge-store img{height:56px;width:auto}
 .pilule:focus-visible,a:focus-visible{outline:3px solid var(--corail);outline-offset:3px}
 .langues{position:absolute;top:16px;right:16px;z-index:5;display:flex;gap:2px;padding:4px;border:1.5px solid rgba(251,238,227,.6);border-radius:999px}
-.langues a{color:var(--creme);text-decoration:none;font-size:.78rem;font-weight:700;padding:.3rem .55rem;border-radius:999px}
+.langues a{color:var(--creme);text-decoration:none;font-size:.9rem;font-weight:700;padding:.7rem .8rem;border-radius:999px;display:inline-flex;align-items:center;min-height:44px}
 .langues a[aria-current]{background:var(--creme);color:var(--encre)}
 .suggestion{display:block;text-align:center;padding:.6rem 1rem;background:var(--corail);color:var(--encre);font-weight:700;text-decoration:none}
 /* Bandeau coupé, comme l'écran de jeu */
@@ -86,3 +86,4 @@ footer nav a{margin:0 .6rem;font-weight:600;display:inline-block;padding:.3rem 0
 .icone{margin:0 auto 12px;border-radius:15px}
 @media (max-width:720px){.soleil{width:80px;height:80px;left:4%;top:-48px;box-shadow:0 0 50px 18px rgba(255,244,232,.7)}.jeu{grid-template-columns:1fr;justify-items:center}.captures .telephone{width:150px}.captures{gap:12px}}
 @media (prefers-reduced-motion:reduce){.vol,.course,.barriere{animation:none}.barriere{left:70%}}
+@media (max-width:520px){.nuit > .espace:first-of-type{margin-top:56px}}
